@@ -2,6 +2,12 @@
 
 *[Read in English](README.md)*
 
+**[Experimente online](https://www.inf.ufrgs.br/lobogames/superapp/visualizador-21-alquerque/)**, no SuperApp do
+[LoBoGames](https://www.inf.ufrgs.br/lobogames/), o programa de extensão da
+UFRGS que leva jogos lógicos de tabuleiro a escolas e comunidades.
+
+![O visualizador no fim de uma partida de Alquerque, com uma peça branca que capturou três peças pretas num só turno](docs/screenshot.png)
+
 Feito por **Augusto Mattei Grohmann** · 25 de novembro de 2026 · desenvolvido
 com Gemini e Claude.
 
@@ -369,26 +375,12 @@ node tools/selfplay.mjs halma --scan 20             # um resumo de vinte
 node tools/selfplay.mjs amazonas --from "1. c1 - a1 - d4  e3 - c1 - b2"
 ```
 
-As duas demonstrações originais não mudaram. A do Alquerque termina em
+A demonstração do Alquerque termina em
 `c1 - e3 - e5 - c3 (x d2 e4 d4)`, três peças numa só jogada. A do Fetaix promove
 com `b4 - a5 [Mullah]` e depois joga `a5 - d2`, quatro pontos abaixo pela
 diagonal longa.
 
-## Desde a versão só com o Alquerque
+## Licença
 
-A primeira versão cobria apenas o capítulo 5: o Alquerque nas suas três etapas
-(Alquerque, Alquerque + promoção, Fetaix). Tudo o que ela fazia continua aqui;
-o seletor *Rules* virou *Game*, com os mesmos três ids para as três etapas. No
-caminho, algumas coisas foram corrigidas:
-
-- o tabuleiro não ficava quadrado numa janela larga (crescia mais alto que a
-  grade);
-- `c3→b4`, a forma que o próprio livro apresenta na p. 112, não era lida;
-- a marca da posição de destino ficava escondida sob a peça;
-- *Play* ficava desabilitado no fim de um registro em vez de recomeçar;
-- um `#` aparecia duas vezes na lista de lances;
-- `prefers-reduced-motion` não interrompia as animações principais.
-
-Um comportamento mudou de propósito: uma lista de captura escrita prevalecia
-sobre o tabuleiro. Agora só prevalece quando a captura é escolha do jogador —
-caso contrário, a própria figura 5.6 do livro removeria as peças erradas.
+[MIT](LICENSE) © 2026 Augusto Mattei Grohmann. A licença cobre o código. O livro
+pertence ao seu autor.

@@ -2,6 +2,12 @@
 
 *[Leia em português](README.pt-BR.md)*
 
+**[Try it online](https://www.inf.ufrgs.br/lobogames/superapp/visualizador-21-alquerque/)**, in the SuperApp of
+[LoBoGames](https://www.inf.ufrgs.br/lobogames/), the UFRGS outreach program
+that brings logic board games to schools and communities.
+
+![The viewer at the end of an Alquerque match, a white piece having captured three black pieces in one turn](docs/screenshot.png)
+
 Made by **Augusto Mattei Grohmann** · 25 November 2026 · built with Gemini and
 Claude.
 
@@ -354,25 +360,12 @@ node tools/selfplay.mjs halma --scan 20             # a summary of twenty
 node tools/selfplay.mjs amazonas --from "1. c1 - a1 - d4  e3 - c1 - b2"
 ```
 
-The two original demos are unchanged. The Alquerque one ends on
+The Alquerque demo ends on
 `c1 - e3 - e5 - c3 (x d2 e4 d4)`, three pieces in one turn. The Fetaix one
 promotes with `b4 - a5 [Mullah]` and then plays `a5 - d2`, four nodes down the
 long diagonal.
 
-## Since the Alquerque-only version
+## License
 
-The first version covered chapter 5 only: Alquerque in its three stages
-(Alquerque, Alquerque + promoção, Fetaix). Everything it did is still here; the *Rules*
-selector became *Game*, with the same three ids for the three stages. Along the
-way a few things were fixed:
-
-- the board was not square on a wide window (it grew taller than its grid);
-- `c3→b4`, the form the book itself introduces on p. 112, was not read;
-- the marker of the square a piece moved to was hidden under the piece;
-- *Play* was disabled at the end of a record instead of starting over;
-- a `#` appeared twice in the move list;
-- `prefers-reduced-motion` did not stop the main animations.
-
-One behaviour changed on purpose: a written capture list used to win over the
-board. It now only wins where the capture is the player's choice — the book's
-own figure 5.6 would otherwise remove the wrong pieces.
+[MIT](LICENSE) © 2026 Augusto Mattei Grohmann. The license covers the code. The
+book belongs to its author.
