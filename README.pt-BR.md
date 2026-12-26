@@ -17,8 +17,7 @@ Ribas — todos jogados no tabuleiro do Alquerque.
 
 Cole uma partida e acompanhe-a lance a lance: veja as peças deslizarem,
 saltarem, entrarem e saírem do tabuleiro, e leia o comentário de cada jogada.
-Ou marque **Play on the board** e jogue uma partida com o mouse, com o registro
-se escrevendo sozinho. HTML5 + CSS3 + módulos ES6 puros; sem framework, sem
+Ou marque **Play on the board** e jogue uma partida com o mouse, enquanto o registro é escrito automaticamente. HTML5 + CSS3 + módulos ES6 puros; sem framework, sem
 etapa de build, sem servidor de aplicação.
 
 A interface da página está em inglês; os nomes de botões e menus aparecem
@@ -38,7 +37,7 @@ abra <http://localhost:8000>.
 `npm start` executa `tools/serve.mjs`, um pequeno servidor sem dependências;
 para usar outra porta, `npm start -- 8080`. No Windows, `python3` costuma abrir
 a Microsoft Store em vez do Python, por isso o comando lá é `python` ou `py`.
-Para parar o servidor, tecle `Ctrl+C` no terminal.
+Para parar o servidor, aperte `Ctrl+C` no terminal.
 
 `http://localhost:8000/#seega` abre um jogo diretamente (qualquer id da tabela
 abaixo). A página lembra o jogo, o registro e a velocidade entre as visitas.
@@ -74,8 +73,7 @@ capítulo do livro; o capítulo 1 apresenta o tabuleiro.
 | 21 | Tigres e Vacas | caça | `tigres` | os tigres comem 6 vacas; as vacas bloqueiam os dois tigres |
 | 22 | Sz’kwa | posicionamento | `szkwa` | mais peças capturadas |
 
-Cada jogo traz o mesmo que o visualizador sempre ofereceu para o Alquerque: a
-posição inicial, as regras (em **Rules**, na página), a notação, uma linha de
+Todos os jogos têm os mesmos recursos: a posição inicial, as regras (em **Rules**, na página), a notação, uma linha de
 estado e um placar próprios, avisos para cada regra que um registro desrespeita,
 e exemplos — uma partida de demonstração comentada, além das figuras e
 registros do próprio livro, em **Example**. As demonstrações são partidas
@@ -88,8 +86,7 @@ costumam combinar o empate.
 **Carregar.** Cole um registro e clique em *Load match*. Um cabeçalho
 `[Jogo "Seega"]` seleciona o jogo sozinho. Trocar o seletor reproduz o que está
 na caixa sob as novas regras — é assim que se comparam, num mesmo registro, as
-três etapas do Alquerque ou os três jogos do Tsoro Yematatu. (Um exemplo não
-editado dá lugar a um exemplo do jogo recém-selecionado.)
+três etapas do Alquerque ou os três jogos do Tsoro Yematatu. (Se a caixa tiver um exemplo sem alterações, ele é trocado por um exemplo do jogo escolhido.)
 
 **Navegar.** Primeiro / Anterior / Reproduzir-Pausar / Próximo / Último, uma
 barra de linha do tempo, um controle de velocidade (de 2,0 s a 0,2 s por lance)
@@ -104,7 +101,7 @@ peças que entraram e peças capturadas.
 
 **Ler.** O placar nomeia os dois lados como o capítulo os chama (Tigres /
 Cabras, Raposa / Cachorros…), sublinha o lado que joga e mostra o que importa
-em cada jogo: peças na mão, capturas frente ao número necessário, pontos,
+em cada jogo: peças na mão, capturas em relação ao número necessário, pontos,
 quanto do lado oposto já foi ocupado. Abaixo do tabuleiro fica o estado da
 partida: de quem é a vez, a fase e o resultado com o seu motivo. A linha
 vencedora, as fileiras que pontuaram e o lado ocupado são desenhados no
@@ -112,8 +109,7 @@ tabuleiro.
 
 **Jogar.** Marque *Play on the board*. As peças que podem se mover ficam
 circuladas; clique numa e depois no destino. Posições livres mostram um ponto;
-peças que podem ser capturadas, um anel vermelho. Uma sequência de saltos é
-clicada pouso a pouso (clique de novo no último pouso para parar antes); um
+peças que podem ser capturadas, um anel vermelho. Numa sequência de saltos, clique em cada ponto de pouso (clique de novo no último para parar antes); um
 par de colocações no Seega são dois cliques; no Amazonas, o terceiro clique é
 onde cai o bloqueio; quando uma captura deixa uma escolha — a peça extra no
 Yoté, a vítima no Dara, aproximação ou afastamento no Fanorona — mais um clique
@@ -270,8 +266,7 @@ pediu uma leitura atenta, ou não diz nada:
 
 ### Erros de impressão do livro
 
-Encontrados ao reproduzir cada figura e registro; `tests/book.test.js` fixa
-cada um, e os exemplos trazem as versões corrigida e impressa.
+Encontrados ao reproduzir cada figura e registro; `tests/book.test.js` tem um teste para cada um, e os exemplos trazem as versões corrigida e impressa.
 
 | Onde | Impresso | O que a figura e as regras dão |
 | --- | --- | --- |
@@ -303,7 +298,7 @@ navegador. O Node só é usado para os testes e, opcionalmente, para
 | `tests/samples.test.js` | cada exemplo da página é reproduzido sem aviso |
 | `tests/input.test.js` | toda jogada legal de cada jogo pode ser feita com cliques, e nada além disso |
 | `tests/fuzz.test.js` | milhares de partidas aleatórias: uma partida legal nunca recebe aviso, uma jogada ilegal nunca passa, peças não são criadas nem perdidas |
-| `tests/ui.mjs` | num navegador de verdade: cada demonstração carrega sem aviso, cada jogo é jogado com cliques reais do mouse e desfeito, teclado, layout em três larguras (pula a si mesmo quando não há Chrome ou Chromium instalado) |
+| `tests/ui.mjs` | num navegador de verdade: cada demonstração carrega sem aviso, cada jogo é jogado com cliques reais do mouse e desfeito, teclado, layout em três larguras (é pulado quando não há Chrome ou Chromium instalado) |
 
 Cada jogo é descrito duas vezes no seu módulo — `legalMoves` lista o que as
 regras permitem, `play` executa o que o registro disser e indica a regra
