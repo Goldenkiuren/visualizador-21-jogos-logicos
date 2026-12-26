@@ -9,7 +9,7 @@ that brings logic board games to schools and communities.
 ![The viewer at the end of an Alquerque match, a white piece having captured three black pieces in one turn](docs/screenshot.png)
 
 Made by **Augusto Mattei Grohmann** · 25 November 2026 · built with Gemini and
-Claude.
+Claude. More about the project on [my portfolio](https://goldenkiuren.github.io/en/projects/21-jogos/).
 
 A dependency-free viewer for written matches of **all 21 games** of
 *Divirta-se com 21 Jogos Lógicos no Mesmo Tabuleiro* (vol. 2), Renato Perez

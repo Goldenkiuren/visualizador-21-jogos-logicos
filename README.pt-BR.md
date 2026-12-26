@@ -9,7 +9,7 @@ UFRGS que leva jogos lógicos de tabuleiro a escolas e comunidades.
 ![O visualizador no fim de uma partida de Alquerque, com uma peça branca que capturou três peças pretas num só turno](docs/screenshot.png)
 
 Feito por **Augusto Mattei Grohmann** · 25 de novembro de 2026 · desenvolvido
-com Gemini e Claude.
+com Gemini e Claude. Mais sobre o projeto no [meu portfólio](https://goldenkiuren.github.io/pt/projects/21-jogos/).
 
 Um visualizador, sem dependências, de partidas registradas dos **21 jogos** de
 *Divirta-se com 21 Jogos Lógicos no Mesmo Tabuleiro* (vol. 2), de Renato Perez
